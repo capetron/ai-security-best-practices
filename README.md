@@ -296,7 +296,7 @@ Effective AI security requires organizational governance beyond technical contro
 
 ## About the Author
 
-**Craig Petronella, CISSP, CMMC-RP** is the founder and CEO of [Petronella Technology Group, Inc.](https://petronellatech.com), a cybersecurity and AI services firm in Raleigh, NC. With over 25 years in information security and extensive experience deploying private AI systems for regulated industries, Craig combines deep cybersecurity expertise with practical AI implementation knowledge.
+**Craig Petronella** is the CEO of [Petronella Technology Group, Inc.](https://petronellatech.com) and [Amazon #1 Best-Selling Author](https://www.amazon.com/stores/author/B00PWED8E4) of 14+ cybersecurity books. With credentials including CMMC-RP, Cisco CCNA (Credential ID CSCO13961360), CWNE, Hubbell Certified, and Digital Forensic Examiner (License 604180-DFE), Craig brings 30+ years of experience in cybersecurity and AI.
 
 Craig has designed and deployed private AI infrastructure for healthcare organizations (HIPAA), defense contractors (CMMC), and financial services firms (SOC 2, PCI DSS). His approach centers on the principle that AI adoption should strengthen, not weaken, an organization's security posture.
 
